@@ -1,0 +1,4 @@
+//Output for thread_creation.c 
+~/Documents/c_programming/output
+❯ ./"thread_creation"
+main thread is running
