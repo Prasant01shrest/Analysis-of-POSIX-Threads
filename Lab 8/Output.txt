@@ -23,4 +23,24 @@ thread 1 is running (iteration 3)
 thread 1 is running (iteration 5)
  main thread is running (iteration 5 )
 
+ //Output for arg_passing.c
+ ~/Documents/c_programming/output
+❯ ./"arg_passing"
+Value is 10
+
+//OUtput for sequential_exec.c
+~/Documents/c_programming/output
+❯ ./"sequential_exec"
+Value is 100000010
+Value is 100000100
+Sequential: value=100000010, value1=100000100
+
+//OUtput for parallel_exec.c
+~/Documents/c_programming/output
+❯ ./"parallel_exec"
+Value is 100000100
+Value is 100000010
+Parallel: value=100000010, value1=100000100
+
+
 
