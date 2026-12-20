@@ -2,3 +2,25 @@
 ~/Documents/c_programming/output
 ❯ ./"thread_creation"
 main thread is running
+
+// Output for thread_synchronization
+~/Documents/c_programming/output
+❯ ./"thread_synchronization"
+main thread is running
+thread 1 is running
+
+//Output for concurrent_exec.c
+~/Documents/c_programming/output
+❯ ./"concurrent_exec"
+main thread is running (iteration 1 )
+thread 1 is running (iteration 1)
+ main thread is running (iteration 2 )
+thread 1 is running (iteration 2)
+ main thread is running (iteration 3 )
+thread 1 is running (iteration 3)
+ thread 1 is running (iteration 4)
+ main thread is running (iteration 4 )
+thread 1 is running (iteration 5)
+ main thread is running (iteration 5 )
+
+
